@@ -1,0 +1,1356 @@
+{
+ "schema": 2,
+ "worlds": {
+  "aegean_terrace": {
+   "code": 1,
+   "variants": [
+    "noon",
+    "golden",
+    "blue_hour"
+   ],
+   "slots": [
+    "sea",
+    "setpiece",
+    "sill",
+    "side_a",
+    "side_b",
+    "utensil",
+    "lanterns"
+   ],
+   "options": {
+    "sea": [
+     "sail_a",
+     "sail_b",
+     "caique_a",
+     "caique_b"
+    ],
+    "setpiece": [
+     "dome_a",
+     "dome_b",
+     "dome_c",
+     "windmill_a",
+     "windmill_b",
+     "windmill_c",
+     "cedar_a",
+     "cedar_b",
+     "chimneys_a",
+     "chimneys_b",
+     "chimneys_c"
+    ],
+    "sill": [
+     "basil",
+     "geranium",
+     "olive_jar"
+    ],
+    "side_a": [
+     "lemon_olives",
+     "bread",
+     "yogurt"
+    ],
+    "side_b": [
+     "oil",
+     "carafe",
+     "cezve_a",
+     "cezve_b",
+     "cezve_c",
+     "lemonade"
+    ],
+    "utensil": [
+     "fork_knife",
+     "fork",
+     "none"
+    ],
+    "lanterns": [
+     "pair_a",
+     "pair_b"
+    ]
+   }
+  },
+  "beach_shack": {
+   "code": 2,
+   "variants": [
+    "midday",
+    "sunset",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "sea",
+    "hanging",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil",
+    "torch"
+   ],
+   "options": {
+    "setpiece": [
+     "boat_a",
+     "boat_b",
+     "boat_c",
+     "boards",
+     "reed_boat_a",
+     "reed_boat_b",
+     "hammock",
+     "drum_grill"
+    ],
+    "sea": [
+     "sail",
+     "pelican",
+     "far_boat"
+    ],
+    "hanging": [
+     "bananas",
+     "shells",
+     "lamps"
+    ],
+    "underlay": [
+     "leaf_a",
+     "leaf_b",
+     "mat"
+    ],
+    "side_a": [
+     "limes_sauce",
+     "chips",
+     "pineapple"
+    ],
+    "side_b": [
+     "coconut",
+     "juice",
+     "soda"
+    ],
+    "utensil": [
+     "fork",
+     "fork_knife",
+     "shell_napkin",
+     "wood_spoon"
+    ],
+    "torch": [
+     "tiki_a",
+     "tiki_b",
+     "tiki_c"
+    ]
+   }
+  },
+  "bistro": {
+   "code": 3,
+   "variants": [
+    "morning",
+    "afternoon",
+    "blue_hour"
+   ],
+   "slots": [
+    "outside",
+    "sill",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "outside": [
+     "bicycle",
+     "column",
+     "fruit_stall",
+     "bench"
+    ],
+    "sill": [
+     "geranium",
+     "books",
+     "radio"
+    ],
+    "side_a": [
+     "baguette",
+     "cornichons",
+     "cheese"
+    ],
+    "side_b": [
+     "creme",
+     "citron",
+     "siphon"
+    ],
+    "utensil": [
+     "fork_knife",
+     "paper",
+     "rolled",
+     "spoon"
+    ]
+   }
+  },
+  "bosphorus": {
+   "code": 4,
+   "variants": [
+    "morning",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "skyline",
+    "water",
+    "street",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "skyline": [
+     "domes",
+     "tower",
+     "bridge"
+    ],
+    "water": [
+     "ferry_a",
+     "ferry_b",
+     "boats_a",
+     "boats_b"
+    ],
+    "street": [
+     "simit_cart",
+     "chestnut"
+    ],
+    "underlay": [
+     "brass_tray",
+     "copper_tray",
+     "runner"
+    ],
+    "side_a": [
+     "tea",
+     "ayran",
+     "coffee"
+    ],
+    "side_b": [
+     "lemon_parsley",
+     "pickles",
+     "bread"
+    ],
+    "utensil": [
+     "fork_knife_a",
+     "fork_knife_b",
+     "spoon_a",
+     "spoon_b",
+     "none"
+    ]
+   }
+  },
+  "breakfast_nook": {
+   "code": 5,
+   "variants": [
+    "sunny",
+    "early",
+    "rainy"
+   ],
+   "slots": [
+    "view",
+    "wall_l",
+    "sill",
+    "shelf",
+    "curtain",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "view": [
+     "garden_a",
+     "garden_b",
+     "garden_c",
+     "strait_a",
+     "strait_b",
+     "rooftops_a",
+     "rooftops_b",
+     "tropics_a",
+     "tropics_b",
+     "balcony_a",
+     "balcony_b",
+     "fir_hill_a",
+     "fir_hill_b"
+    ],
+    "wall_l": [
+     "clock",
+     "print",
+     "calendar"
+    ],
+    "sill": [
+     "herbs",
+     "jar_flowers",
+     "fruit"
+    ],
+    "shelf": [
+     "mugs",
+     "jars",
+     "tins"
+    ],
+    "curtain": [
+     "gingham_a",
+     "gingham_b",
+     "gingham_c",
+     "lace_a",
+     "lace_b",
+     "blind_a",
+     "blind_b",
+     "shutters_a",
+     "shutters_b",
+     "block_print_a",
+     "block_print_b"
+    ],
+    "underlay": [
+     "placemat_a",
+     "placemat_b",
+     "straw_a",
+     "straw_b",
+     "tray_a",
+     "tray_b",
+     "bamboo_a",
+     "bamboo_b",
+     "steel_a",
+     "steel_b"
+    ],
+    "side_a": [
+     "olives_cheese_a",
+     "olives_cheese_b",
+     "labneh_a",
+     "labneh_b",
+     "pickles_rice_a",
+     "pickles_rice_b",
+     "fruit_plate_a",
+     "fruit_plate_b",
+     "chutney_a",
+     "chutney_b",
+     "croissant_a",
+     "croissant_b",
+     "toast_jam_a",
+     "toast_jam_b",
+     "syrup_a",
+     "syrup_b",
+     "syrup_c"
+    ],
+    "side_b": [
+     "mug_a",
+     "mug_b",
+     "mug_c",
+     "tulip_tea_a",
+     "tulip_tea_b",
+     "mint_tea_a",
+     "mint_tea_b",
+     "green_tea_a",
+     "green_tea_b",
+     "milk_tea_a",
+     "milk_tea_b",
+     "cafe_bowl_a",
+     "cafe_bowl_b",
+     "orange_juice_a",
+     "orange_juice_b",
+     "iced_coffee_a",
+     "iced_coffee_b",
+     "teapot_cup_a",
+     "teapot_cup_b"
+    ],
+    "utensil": [
+     "fork_knife",
+     "spoon",
+     "none",
+     "chopsticks_a",
+     "chopsticks_b"
+    ]
+   }
+  },
+  "cantina": {
+   "code": 6,
+   "variants": [
+    "afternoon",
+    "sunset",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "side_a",
+    "side_b",
+    "utensil",
+    "candles"
+   ],
+   "options": {
+    "setpiece": [
+     "adobe",
+     "cart",
+     "agaves",
+     "volcano",
+     "arch_gate"
+    ],
+    "side_a": [
+     "limes",
+     "salsas",
+     "onions"
+    ],
+    "side_b": [
+     "hibiscus",
+     "clay_mug",
+     "rice_milk"
+    ],
+    "utensil": [
+     "napkin",
+     "basket",
+     "fork_napkin"
+    ],
+    "candles": [
+     "bags_a",
+     "bags_b",
+     "bags_c"
+    ]
+   }
+  },
+  "dhaba": {
+   "code": 7,
+   "variants": [
+    "morning",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "mid_l",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece": [
+     "truck_a",
+     "truck_b",
+     "rickshaw",
+     "outrigger_a",
+     "outrigger_b",
+     "peaks"
+    ],
+    "mid_l": [
+     "oven",
+     "chai",
+     "kadhai"
+    ],
+    "underlay": [
+     "thali_a",
+     "thali_b",
+     "thali_c",
+     "leaf_a",
+     "leaf_b",
+     "leaf_c"
+    ],
+    "side_a": [
+     "chutneys",
+     "raita",
+     "papad",
+     "momo_dip"
+    ],
+    "side_b": [
+     "chai",
+     "lassi",
+     "kulhad"
+    ],
+    "utensil": [
+     "onion_lemon",
+     "spoon",
+     "napkin"
+    ]
+   }
+  },
+  "diner": {
+   "code": 8,
+   "variants": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "slots": [
+    "setpiece_l",
+    "setpiece_r",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece_l": [
+     "neon",
+     "jukebox",
+     "menu_clock"
+    ],
+    "setpiece_r": [
+     "coffee",
+     "shakes",
+     "pie_case",
+     "boil_pot_a",
+     "boil_pot_b"
+    ],
+    "underlay": [
+     "paper_mat_a",
+     "paper_mat_b",
+     "paper_mat_c",
+     "basket_a",
+     "basket_b"
+    ],
+    "side_a": [
+     "squeeze",
+     "shakers",
+     "creamers",
+     "hot_sauce_a",
+     "hot_sauce_b"
+    ],
+    "side_b": [
+     "coffee_mug",
+     "shake",
+     "iced_tea",
+     "soda"
+    ],
+    "utensil": [
+     "rolled",
+     "napkin_set",
+     "check",
+     "spoon_a",
+     "spoon_b"
+    ]
+   }
+  },
+  "hawker": {
+   "code": 9,
+   "variants": [
+    "morning",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "shelf",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece": [
+     "stools",
+     "scooter",
+     "crates",
+     "frangipani"
+    ],
+    "shelf": [
+     "noodles_a",
+     "noodles_b",
+     "satay",
+     "mortar",
+     "banana_a",
+     "banana_b"
+    ],
+    "underlay": [
+     "leaf_a",
+     "leaf_b",
+     "tray_a",
+     "tray_b"
+    ],
+    "side_a": [
+     "caddy",
+     "limes",
+     "sambal"
+    ],
+    "side_b": [
+     "iced_tea",
+     "coconut",
+     "tin_mug",
+     "bag_drink"
+    ],
+    "utensil": [
+     "fork_spoon",
+     "chop_spoon_a",
+     "chop_spoon_b",
+     "canister",
+     "tissue"
+    ]
+   }
+  },
+  "hearth": {
+   "code": 10,
+   "variants": [
+    "snow_day",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "view",
+    "wall",
+    "mantel",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "view": [
+     "pines_a",
+     "pines_b",
+     "pines_c",
+     "village_a",
+     "village_b",
+     "village_c",
+     "valley_a",
+     "valley_b",
+     "moor_a",
+     "moor_b",
+     "generic"
+    ],
+    "wall": [
+     "skis_a",
+     "skis_b",
+     "skis_c",
+     "textile_a",
+     "textile_b",
+     "peppers",
+     "carpet_a",
+     "carpet_b",
+     "plates_a",
+     "plates_b",
+     "pans"
+    ],
+    "mantel": [
+     "clock",
+     "mugs",
+     "jars",
+     "teapot_a",
+     "teapot_b"
+    ],
+    "underlay": [
+     "runner",
+     "trencher",
+     "wool_mat",
+     "linen_a",
+     "linen_b",
+     "linen_c",
+     "plaid_a",
+     "plaid_b"
+    ],
+    "side_a": [
+     "rye",
+     "pickles",
+     "sour_cream",
+     "walnut_sauce_a",
+     "walnut_sauce_b"
+    ],
+    "side_b": [
+     "enamel_mug",
+     "berry_drink",
+     "stone_mug",
+     "tea_glass_a",
+     "tea_glass_b"
+    ],
+    "utensil": [
+     "fork_knife",
+     "fork_spoon",
+     "candle",
+     "wood_spoon_a",
+     "wood_spoon_b"
+    ]
+   }
+  },
+  "izakaya": {
+   "code": 11,
+   "variants": [
+    "day",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "shelf_l",
+    "shelf_r",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece": [
+     "window",
+     "shoji",
+     "yatai"
+    ],
+    "shelf_l": [
+     "flasks",
+     "bowls",
+     "kettle"
+    ],
+    "shelf_r": [
+     "cups",
+     "bonsai",
+     "jars"
+    ],
+    "side_a": [
+     "soy",
+     "pickles",
+     "edamame"
+    ],
+    "side_b": [
+     "yunomi",
+     "kyusu",
+     "water"
+    ],
+    "utensil": [
+     "chopsticks",
+     "oshibori",
+     "tray",
+     "spoon"
+    ]
+   }
+  },
+  "patisserie": {
+   "code": 12,
+   "variants": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "slots": [
+    "display",
+    "stand",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "display": [
+     "pastry_case_a",
+     "pastry_case_b",
+     "pastry_case_c",
+     "sweet_shop_a",
+     "sweet_shop_b",
+     "sweet_shop_c",
+     "mithai_a",
+     "mithai_b",
+     "wagashi_a",
+     "wagashi_b",
+     "fruit_ice_a",
+     "fruit_ice_b",
+     "fruit_ice_c",
+     "pie_counter_a"
+    ],
+    "stand": [
+     "tiers_a",
+     "tiers_b",
+     "tiers_c",
+     "scale_a",
+     "scale_b",
+     "scale_c",
+     "tea_shelf_a",
+     "tea_shelf_b",
+     "blender_a",
+     "blender_b",
+     "blender_c",
+     "cake_dome_a",
+     "cake_dome_b"
+    ],
+    "underlay": [
+     "doily_a",
+     "doily_b",
+     "doily_c",
+     "slab_a",
+     "slab_b",
+     "slab_c",
+     "lacquer_a",
+     "lacquer_b",
+     "saucer_a",
+     "saucer_b",
+     "saucer_c",
+     "leaf_a",
+     "leaf_b"
+    ],
+    "side_a": [
+     "sugar",
+     "cream",
+     "biscuits",
+     "nuts_a",
+     "nuts_b",
+     "nuts_c",
+     "fruit_a",
+     "fruit_b",
+     "fruit_c"
+    ],
+    "side_b": [
+     "espresso",
+     "hot_chocolate",
+     "latte",
+     "tulip_tea_a",
+     "tulip_tea_b",
+     "coffee_small_a",
+     "coffee_small_b",
+     "whisked_tea_a",
+     "whisked_tea_b",
+     "milk_tea_a",
+     "milk_tea_b",
+     "milk_bottle",
+     "iced_coffee_a",
+     "iced_coffee_b",
+     "iced_coffee_c"
+    ],
+    "utensil": [
+     "cake_fork",
+     "spoon",
+     "tongs_bag"
+    ]
+   }
+  },
+  "pojangmacha": {
+   "code": 13,
+   "variants": [
+    "day",
+    "dusk",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "neon_l",
+    "neon_r",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece": [
+     "pot_cart",
+     "scooter",
+     "vending",
+     "tent_far"
+    ],
+    "neon_l": [
+     "ring_bar",
+     "column",
+     "arrow"
+    ],
+    "neon_r": [
+     "tall",
+     "circle",
+     "zigzag"
+    ],
+    "side_a": [
+     "banchan",
+     "radish",
+     "egg"
+    ],
+    "side_b": [
+     "kettle",
+     "barley",
+     "cans"
+    ],
+    "utensil": [
+     "metal_set",
+     "tongs",
+     "tissue"
+    ]
+   }
+  },
+  "savanna_market": {
+   "code": 14,
+   "variants": [
+    "morning",
+    "golden",
+    "dusk"
+   ],
+   "slots": [
+    "far",
+    "stall",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil",
+    "lamp"
+   ],
+   "options": {
+    "far": [
+     "baobab_a",
+     "baobab_b",
+     "huts_a",
+     "huts_b",
+     "flat_mountain",
+     "dhow"
+    ],
+    "stall": [
+     "baskets",
+     "spices",
+     "calabash",
+     "basket_table",
+     "drum_grill",
+     "skewers_a",
+     "skewers_b",
+     "charcoal_stove"
+    ],
+    "underlay": [
+     "raffia_a",
+     "raffia_b",
+     "tray_a",
+     "tray_b",
+     "leaf_a",
+     "leaf_b"
+    ],
+    "side_a": [
+     "pepper_sauce_a",
+     "pepper_sauce_b",
+     "plantain_a",
+     "plantain_b",
+     "flatbread_rolls",
+     "relish"
+    ],
+    "side_b": [
+     "hibiscus_a",
+     "hibiscus_b",
+     "ginger_a",
+     "ginger_b",
+     "clay_coffee",
+     "enamel_chai",
+     "red_tea"
+    ],
+    "utensil": [
+     "wash_bowl_a",
+     "wash_bowl_b",
+     "wood_spoon_a",
+     "wood_spoon_b",
+     "enamel_spoon_a",
+     "enamel_spoon_b"
+    ],
+    "lamp": [
+     "hurricane_a",
+     "hurricane_b"
+    ]
+   }
+  },
+  "teahouse": {
+   "code": 15,
+   "variants": [
+    "morning",
+    "afternoon",
+    "night"
+   ],
+   "slots": [
+    "setpiece",
+    "wall_l",
+    "shelf",
+    "side_a",
+    "side_b",
+    "utensil"
+   ],
+   "options": {
+    "setpiece": [
+     "moon",
+     "lane"
+    ],
+    "wall_l": [
+     "scroll",
+     "fan",
+     "glyphs",
+     "cage"
+    ],
+    "shelf": [
+     "steamers",
+     "tea_set",
+     "ginger_jar"
+    ],
+    "side_a": [
+     "sauce",
+     "dumplings",
+     "pickles"
+    ],
+    "side_b": [
+     "gaiwan",
+     "teapot",
+     "glass"
+    ],
+    "utensil": [
+     "rest",
+     "sleeve",
+     "napkin",
+     "spoon"
+    ]
+   }
+  },
+  "tiled_courtyard": {
+   "code": 16,
+   "variants": [
+    "day",
+    "golden",
+    "night"
+   ],
+   "slots": [
+    "far",
+    "court",
+    "tree",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil",
+    "arch"
+   ],
+   "options": {
+    "far": [
+     "dome_a",
+     "dome_b",
+     "dome_c",
+     "tower_a",
+     "tower_b",
+     "wind_tower_a",
+     "wind_tower_b",
+     "balcony_a",
+     "balcony_b"
+    ],
+    "court": [
+     "fountain",
+     "pool",
+     "samovar_a",
+     "samovar_b",
+     "samovar_c",
+     "well"
+    ],
+    "tree": [
+     "citrus_a",
+     "citrus_b",
+     "pomegranate_a",
+     "pomegranate_b",
+     "pomegranate_c",
+     "date_palm_a",
+     "date_palm_b",
+     "date_palm_c",
+     "cypress"
+    ],
+    "underlay": [
+     "sofreh_a",
+     "sofreh_b",
+     "sofreh_c",
+     "low_table_a",
+     "low_table_b",
+     "low_table_c"
+    ],
+    "side_a": [
+     "mint_tea_a",
+     "mint_tea_b",
+     "pear_glass_a",
+     "pear_glass_b",
+     "coffee_pot_a",
+     "coffee_pot_b",
+     "tea_bowl_a",
+     "tea_bowl_b",
+     "sweets",
+     "fruit_bowl",
+     "jug"
+    ],
+    "side_b": [
+     "dates",
+     "flatbread",
+     "herbs_a",
+     "herbs_b",
+     "yogurt"
+    ],
+    "utensil": [
+     "spoon",
+     "fork_spoon",
+     "none"
+    ],
+    "arch": [
+     "pointed",
+     "horseshoe",
+     "plain"
+    ]
+   }
+  },
+  "trattoria": {
+   "code": 17,
+   "variants": [
+    "lunch",
+    "evening",
+    "late"
+   ],
+   "slots": [
+    "setpiece",
+    "shelf",
+    "underlay",
+    "side_a",
+    "side_b",
+    "utensil",
+    "candle"
+   ],
+   "options": {
+    "setpiece": [
+     "hill_window_a",
+     "hill_window_b",
+     "hill_window_c",
+     "iron_window_a",
+     "iron_window_b",
+     "tile_panel_a",
+     "tile_panel_b",
+     "grill_a",
+     "grill_b",
+     "niche"
+    ],
+    "shelf": [
+     "oils",
+     "candle_bottle",
+     "tins"
+    ],
+    "underlay": [
+     "board",
+     "paper",
+     "charger"
+    ],
+    "side_a": [
+     "bread",
+     "cheese",
+     "olives"
+    ],
+    "side_b": [
+     "carafe",
+     "moka",
+     "lemon_soda"
+    ],
+    "utensil": [
+     "fork_spoon",
+     "fork_knife",
+     "rolled"
+    ],
+    "candle": [
+     "stub_a",
+     "stub_b",
+     "stub_c"
+    ]
+   }
+  }
+ },
+ "weather": [
+  "none",
+  "rain",
+  "snow",
+  "drizzle",
+  "monsoon"
+ ],
+ "vessels": [
+  "plate",
+  "bowl",
+  "skillet",
+  "glass"
+ ],
+ "mains": [
+  "fillet",
+  "stack",
+  "tacos",
+  "rolls",
+  "eggs",
+  "mound"
+ ],
+ "shapes": [
+  "dot",
+  "berry",
+  "drop",
+  "ring",
+  "olive",
+  "leaf",
+  "cube",
+  "slice"
+ ],
+ "palette": [
+  "#F08A4B",
+  "#C2453F",
+  "#F2A07A",
+  "#F1E3CB",
+  "#E6B77A",
+  "#9A5A3C",
+  "#D98A6A",
+  "#F3E3B8",
+  "#C8452B",
+  "#C0392B",
+  "#D9A93A",
+  "#EADFC4",
+  "#B5692F",
+  "#D9B25F",
+  "#8FC36B",
+  "#A83255",
+  "#5A3420",
+  "#E08A3A",
+  "#B88A3E",
+  "#7A4A33",
+  "#E2C98B",
+  "#A98A6A",
+  "#6B4A6E",
+  "#B6D58E",
+  "#E7CF8E",
+  "#EBD59B",
+  "#F4EDDA",
+  "#F1D36A",
+  "#B8456B",
+  "#F2D64B",
+  "#E3A857",
+  "#E8D9B0",
+  "#7FB069",
+  "#CFE8B0",
+  "#5E9C4A",
+  "#4E8B3A",
+  "#6FB06A",
+  "#EBD6A6",
+  "#F7F2EA",
+  "#E4572E",
+  "#4A5FA8",
+  "#4A2E3B",
+  "#8A6A4A",
+  "#FFB15C",
+  "#5A3A28",
+  "#C9A074",
+  "#F0A830",
+  "#8FB048",
+  "#D98AA8",
+  "#8A5A3C",
+  "#8DA67A",
+  "#6B3FA0",
+  "#3D5FB8"
+ ],
+ "archetypes": [
+  "fillet",
+  "sliced",
+  "skewers",
+  "pieces",
+  "stew",
+  "broth",
+  "smooth_soup",
+  "strands",
+  "stir_fry",
+  "salad",
+  "grain",
+  "platter",
+  "flatbread",
+  "parcels",
+  "sandwich",
+  "taco_wrap",
+  "eggs",
+  "dip",
+  "stack",
+  "slice",
+  "small_sweets",
+  "coupe",
+  "drink"
+ ],
+ "forms": [
+  "plate",
+  "wide_bowl",
+  "deep_bowl",
+  "pot",
+  "tray",
+  "pan",
+  "steamer",
+  "basket",
+  "leaf",
+  "dessert_plate",
+  "coupe",
+  "coupe_clay",
+  "glass_bowl",
+  "board"
+ ],
+ "families": [
+  "salmon",
+  "tuna",
+  "white_fish",
+  "shrimp",
+  "poultry",
+  "red_meat",
+  "pork",
+  "tofu",
+  "egg_white",
+  "egg_yolk",
+  "crumb",
+  "dough_baked",
+  "dough_pale",
+  "rice",
+  "rice_gold",
+  "potato",
+  "corn",
+  "cheese_melt",
+  "legume",
+  "lentil",
+  "red_lentil",
+  "bean_dark",
+  "mushroom",
+  "eggplant",
+  "greens",
+  "lettuce",
+  "cucumber",
+  "radicchio",
+  "onion_pink",
+  "pepper_red",
+  "squash",
+  "beet",
+  "tomato",
+  "chili_red",
+  "curry_orange",
+  "curry_gold",
+  "green_herb",
+  "cream",
+  "yogurt",
+  "soy_glaze",
+  "gravy",
+  "broth",
+  "broth_milky",
+  "pan_jus",
+  "olive_oil",
+  "chocolate",
+  "caramel",
+  "custard",
+  "berry",
+  "blueberry",
+  "citrus_yellow",
+  "matcha"
+ ],
+ "familyHex": [
+  "#F08A4B",
+  "#C2453F",
+  "#F1E3CB",
+  "#F2A07A",
+  "#E6B77A",
+  "#9A5A3C",
+  "#D98A6A",
+  "#F3E3B8",
+  "#FBF6EA",
+  "#F5B82E",
+  "#E3A857",
+  "#E0B06A",
+  "#EBD59B",
+  "#F4EDDA",
+  "#F0C548",
+  "#E7CF8E",
+  "#F5CB3A",
+  "#F7D36E",
+  "#E2C98B",
+  "#B88A3E",
+  "#E3923A",
+  "#7A4A33",
+  "#A98A6A",
+  "#6B4A6E",
+  "#6FAE4A",
+  "#8FC36B",
+  "#B6D58E",
+  "#A8447A",
+  "#E48AAA",
+  "#DB4A2E",
+  "#E08A3A",
+  "#A83255",
+  "#C8452B",
+  "#C0392B",
+  "#E0863C",
+  "#D9A93A",
+  "#7AA63E",
+  "#EADFC4",
+  "#F2F4EC",
+  "#B5692F",
+  "#8A4A2C",
+  "#D9B25F",
+  "#E8DBBB",
+  "#E9CF7A",
+  "#CDBE3C",
+  "#5A3420",
+  "#D48A2A",
+  "#F3D884",
+  "#B8456B",
+  "#4A5FA8",
+  "#F2D64B",
+  "#94B24E"
+ ]
+}
