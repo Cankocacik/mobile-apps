@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cankocacik.github.io/mobile-apps/flavorjar/sitemap.xml
