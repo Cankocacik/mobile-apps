@@ -82,3 +82,5 @@ footer { margin: 40px 0 0; padding: 18px 0 calc(32px + env(safe-area-inset-botto
 footer p { margin: 0 0 6px; }
 @media (max-width: 380px) { h1 { font-size: 24px; } .bars .axis { width: 50px; } .bars .lvl { width: 56px; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.btn.store { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.1; padding: 9px 22px 10px; background: #000; color: #fff; border: 1px solid #A6A6A6; font-size: 1.2rem; }
+.btn.store small { font-size: .7rem; font-weight: 400; }
