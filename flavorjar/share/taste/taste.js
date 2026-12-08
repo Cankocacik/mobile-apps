@@ -76,6 +76,13 @@
     return base + (base.indexOf('?') >= 0 ? '&' : '?') + 'referrer=' + ref;
   }
 
+  // iPhone, iPod, iPad (iPadOS reports a Mac with touch points).
+  function isIos(nav) {
+    if (!nav) return false;
+    var ua = nav.userAgent || '';
+    return /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && (nav.maxTouchPoints || 0) > 1);
+  }
+
   // ---------------------------------------------------------------- page (browser only)
 
   function el(tag, cls, text) {
@@ -108,9 +115,13 @@
 
     var cta = el('div', 'cta');
     var play = storeLink(cfg.tasteStoreUrl || cfg.playStoreUrl, data.code);
-    if (play) { var g = el('a', 'btn primary', 'Find your own taste — take the 1-minute taste test in Flavorjar'); g.href = play; g.rel = 'noopener'; cta.appendChild(g); }
+    var ios = isIos(typeof navigator !== 'undefined' ? navigator : null);
+    var label = 'Find your own taste — take the 1-minute taste test in Flavorjar';
+    // iPhone/iPad: the App Store is the main button (Play would be a dead end); everyone else: Play first, App Store second.
+    if (ios && cfg.appStoreUrl) { var a0 = el('a', 'btn primary', label); a0.href = cfg.appStoreUrl; a0.rel = 'noopener'; cta.appendChild(a0); }
+    else if (play) { var g = el('a', 'btn primary', label); g.href = play; g.rel = 'noopener'; cta.appendChild(g); }
     var open = el('a', 'btn', 'Open in Flavorjar'); open.href = (cfg.appScheme || 'flavorjar://share/') + 'taste#' + data.code; cta.appendChild(open);
-    if (cfg.appStoreUrl) { var s = el('a', 'btn', 'Get it on the App Store'); s.href = cfg.appStoreUrl; s.rel = 'noopener'; cta.appendChild(s); }
+    if (cfg.appStoreUrl && !ios) { var s = el('a', 'btn', 'Get it on the App Store'); s.href = cfg.appStoreUrl; s.rel = 'noopener'; cta.appendChild(s); }
     body.appendChild(cta);
     body.appendChild(el('p', 'privacy', 'This page was built on your device from the link. The taste numbers are in the part of the link after the # sign, which is never sent to any server. No cookies, no trackers.'));
     app.appendChild(body);
@@ -127,7 +138,7 @@
     try { render(decodeTaste(location.hash), cfg); } catch (e) { renderProblem(e); }
   }
 
-  var api = { decodeTaste: decodeTaste, storeLink: storeLink, cleanName: cleanName, TasteError: TasteError, AXES: AXES, REFERRER_KEY: REFERRER_KEY };
+  var api = { isIos: isIos, decodeTaste: decodeTaste, storeLink: storeLink, cleanName: cleanName, TasteError: TasteError, AXES: AXES, REFERRER_KEY: REFERRER_KEY };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else { root.FJTaste = api; document.addEventListener('DOMContentLoaded', main); }
 })(typeof window !== 'undefined' ? window : globalThis);
