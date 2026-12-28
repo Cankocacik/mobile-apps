@@ -84,3 +84,22 @@ footer p { margin: 0 0 6px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 .btn.store { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.1; padding: 9px 22px 10px; background: #000; color: #fff; border: 1px solid #A6A6A6; font-size: 1.2rem; }
 .btn.store small { font-size: .7rem; font-weight: 400; }
+body { overflow-wrap: break-word; }
+.langs { margin-top: 10px; }
+.langs span { color: var(--text); font-weight: 600; }
+html:lang(de) .bars .axis, html:lang(tr) .bars .axis { width: 62px; }
+html:lang(de) .bars .lvl, html:lang(tr) .bars .lvl { width: 68px; }
+/* Light theme: the same layout on the app's paper tones, for readers whose system is set to light. */
+@media (prefers-color-scheme: light) {
+  :root { --bg0:#FBF7F0; --bg1:#F4ECDF; --card:#FFFFFF; --border:#DDD0BD; --text:#1F2A33; --muted:#55636E; --accent:#B8650F; --on-accent:#1A1206; --teal:#1F8A7A; --link:#0B6A5D; }
+  a:hover { color: #06433B; }
+  .chips li { background: rgba(255,255,255,.75); }
+  .trk { background: #E9DFD0; }
+  .trk rect.t { fill: #E9DFD0; }
+  .pair { background: linear-gradient(135deg, #E4F3EF, #EEF3F8); border-color: rgba(31,138,122,.4); }
+  .pair .n { color: #17695D; }
+  .pair .why { color: #2B3A45; }
+  .pair details { border-top-color: rgba(31,138,122,.3); }
+  .cta { background: linear-gradient(135deg, #FFF1DA, #F7EEE1); }
+  .find input { background: #FFFFFF; }
+}
