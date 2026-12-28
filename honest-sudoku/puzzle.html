@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-state="none">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1D2B4F">
+<title>A sudoku puzzle for you – Honest Sudoku</title>
+<meta name="description" content="This is the puzzle. Open it in Honest Sudoku to play it with hints that show the logic, one step at a time.">
+<link rel="canonical" href="https://cankocacik.github.io/mobile-apps/honest-sudoku/puzzle.html">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/techniques.css">
+<link rel="stylesheet" href="assets/puzzle.css">
+<meta name="apple-itunes-app" content="app-id=6842976193">
+<meta property="og:site_name" content="Honest Sudoku">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A sudoku puzzle for you – Honest Sudoku">
+<meta property="og:description" content="This is the puzzle. Open it in Honest Sudoku to play it with hints that show the logic, one step at a time.">
+<meta property="og:url" content="https://cankocacik.github.io/mobile-apps/honest-sudoku/puzzle.html">
+<meta property="og:image" content="https://cankocacik.github.io/mobile-apps/honest-sudoku/assets/og/en-index.png">
+<script src="assets/puzzle.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="./">Honest Sudoku</a><nav class="lang pz-lang" aria-label="Language"><a lang="en" hreflang="en" data-set-lang="en" href="?lang=en">English</a> <a lang="tr" hreflang="tr" data-set-lang="tr" href="?lang=tr">Türkçe</a> <a lang="de" hreflang="de" data-set-lang="de" href="?lang=de">Deutsch</a></nav></header>
+<main id="main" class="pz-main">
+<section class="pz-ok">
+<h1 lang="en" data-l="en">Someone sent you a sudoku</h1>
+<h1 lang="tr" data-l="tr">Biri sana bir sudoku gönderdi</h1>
+<h1 lang="de" data-l="de">Jemand hat dir ein Sudoku geschickt</h1>
+<p class="lead" lang="en" data-l="en">This is the puzzle. Open it in Honest Sudoku to play it with hints that show the logic, one step at a time.</p>
+<p class="lead" lang="tr" data-l="tr">Bulmaca bu. Honest Sudoku'da açıp mantığı adım adım gösteren ipuçlarıyla oynayabilirsin.</p>
+<p class="lead" lang="de" data-l="de">Das ist das Rätsel. Öffne es in Honest Sudoku und spiel es mit Hinweisen, die dir die Logik Schritt für Schritt zeigen.</p>
+<svg id="pz-board" class="pz-board" viewBox="0 0 450 450" role="img" aria-label="Sudoku"></svg>
+<p class="stores"><a id="pz-open" class="btn"><span lang="en" data-l="en">Open in the app</span><span lang="tr" data-l="tr">Uygulamada aç</span><span lang="de" data-l="de">In der App öffnen</span></a></p>
+<p class="note" lang="en" data-l="en">The button works once Honest Sudoku is on this phone. Not installed yet? Get it below, then come back and tap it again.</p>
+<p class="note" lang="tr" data-l="tr">Düğme, Honest Sudoku bu telefonda yüklüyse çalışır. Yüklü değilse aşağıdan indir, sonra buraya dönüp yeniden dokun.</p>
+<p class="note" lang="de" data-l="de">Der Knopf funktioniert, sobald Honest Sudoku auf diesem Telefon ist. Noch nicht installiert? Lade die App unten, komm zurück und tippe noch einmal.</p>
+<p class="note" lang="en" data-l="en">Or copy this line and paste it under &quot;Enter your own puzzle&quot; in the app:</p>
+<p class="note" lang="tr" data-l="tr">Ya da bu satırı kopyalayıp uygulamada &quot;Kendi bulmacanı gir&quot; ekranına yapıştır:</p>
+<p class="note" lang="de" data-l="de">Oder kopiere diese Zeile und füge sie in der App unter „Eigenes Rätsel eingeben“ ein:</p>
+<code id="pz-line" class="pz-line"></code>
+</section>
+<section class="pz-none pz-empty">
+<h1 lang="en" data-l="en">There is no puzzle in this link</h1>
+<h1 lang="tr" data-l="tr">Bu bağlantıda bulmaca yok</h1>
+<h1 lang="de" data-l="de">In diesem Link steckt kein Rätsel</h1>
+<p lang="en" data-l="en">A shared puzzle travels at the end of the address, after the # sign: 81 digits. This address has none, or part of it was cut off on the way. Ask for the link again, or get the app and type the puzzle in yourself.</p>
+<p lang="tr" data-l="tr">Paylaşılan bulmaca adresin sonunda, # işaretinden sonra taşınır: 81 rakam. Bu adreste yok ya da yolda bir kısmı kesilmiş. Bağlantıyı yeniden iste ya da uygulamayı indirip bulmacayı kendin gir.</p>
+<p lang="de" data-l="de">Ein geteiltes Rätsel steht am Ende der Adresse, nach dem Zeichen #: 81 Ziffern. In dieser Adresse fehlt es, oder ein Teil ging unterwegs verloren. Bitte noch einmal um den Link oder lade die App und gib das Rätsel selbst ein.</p>
+</section>
+<section class="cta">
+<h2 lang="en" data-l="en">Get Honest Sudoku</h2>
+<h2 lang="tr" data-l="tr">Honest Sudoku'yu indir</h2>
+<h2 lang="de" data-l="de">Honest Sudoku laden</h2>
+<p lang="en" data-l="en">A sudoku that teaches: 21 solving techniques as short lessons, and hints that point at the next logical step on your own board. No pop-up ads.</p>
+<p lang="tr" data-l="tr">Öğreten bir sudoku: 21 çözüm tekniği kısa dersler hâlinde, ipuçları da kendi tahtanda sıradaki mantık adımını gösterir. Pop-up reklam yok.</p>
+<p lang="de" data-l="de">Ein Sudoku, das dir etwas beibringt: 21 Lösungstechniken als kurze Lektionen und Hinweise, die dir auf deinem eigenen Gitter den nächsten logischen Schritt zeigen. Keine Pop-up-Werbung.</p>
+<p class="stores"><a class="btn" data-store="ios" href="https://apps.apple.com/app/id6842976193?ct=web_puzzle"><span lang="en" data-l="en">Download on the App Store</span><span lang="tr" data-l="tr">App Store'dan indir</span><span lang="de" data-l="de">Laden im App Store</span></a> <a class="btn alt" data-store="play" href="https://play.google.com/store/apps/details?id=com.honestsudoku.game&amp;referrer=utm_source%3Dweb_puzzle%26utm_medium%3Dweb"><span lang="en" data-l="en">Get it on Google Play</span><span lang="tr" data-l="tr">Google Play'den indir</span><span lang="de" data-l="de">Jetzt bei Google Play</span></a></p>
+<p class="note" lang="en" data-l="en">For iPhone, iPad and Android. English, German and Turkish.</p>
+<p class="note" lang="tr" data-l="tr">iPhone, iPad ve Android için. Türkçe, İngilizce ve Almanca.</p>
+<p class="note" lang="de" data-l="de">Für iPhone, iPad und Android. Deutsch, Englisch und Türkisch.</p>
+</section>
+<p class="note" lang="en" data-l="en">The puzzle stays in your browser: the part of an address after # is never sent to a server, and this page stores nothing.</p>
+<p class="note" lang="tr" data-l="tr">Bulmaca tarayıcında kalır: adresin # işaretinden sonraki kısmı sunucuya hiç gönderilmez, bu sayfa da hiçbir şey saklamaz.</p>
+<p class="note" lang="de" data-l="de">Das Rätsel bleibt in deinem Browser: Der Teil einer Adresse nach # wird nie an einen Server geschickt, und diese Seite speichert nichts.</p>
+<div id="pz-alt" class="pz-alt"><span lang="en" data-l="en">The shared sudoku puzzle: a 9 by 9 grid with the given digits</span>
+<span lang="tr" data-l="tr">Paylaşılan sudoku bulmacası: verilen rakamlarla 9’a 9 ızgara</span>
+<span lang="de" data-l="de">Das geteilte Sudoku: ein Gitter aus 9 mal 9 Zellen mit den vorgegebenen Ziffern</span></div>
+</main>
+<footer><p lang="en" data-l="en">Made by one person.</p>
+<p lang="tr" data-l="tr">Bu oyunu tek kişi yapıyor.</p>
+<p lang="de" data-l="de">Von einer Person gemacht.</p><a href="./">Honest Sudoku</a><a lang="en" data-l="en" href="techniques/">Sudoku techniques</a><a lang="tr" data-l="tr" href="tr/teknikler/">Sudoku teknikleri</a><a lang="de" data-l="de" href="de/techniken/">Sudoku-Techniken</a></footer>
+</div>
+</body>
+</html>

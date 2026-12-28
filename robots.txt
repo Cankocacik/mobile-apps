@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://cankocacik.github.io/mobile-apps/sitemap.xml
 Sitemap: https://cankocacik.github.io/mobile-apps/flavorjar/sitemap.xml
 Sitemap: https://cankocacik.github.io/mobile-apps/sort-pop/sitemap.xml
+Sitemap: https://cankocacik.github.io/mobile-apps/honest-sudoku/sitemap-techniques.xml

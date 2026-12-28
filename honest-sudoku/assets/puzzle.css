@@ -1,0 +1,20 @@
+/* The shared-puzzle landing page (puzzle.html). Loaded after techniques.css: same tokens, buttons and footer. */
+[data-l]{display:none}
+html[data-lang=en] [data-l=en],html[data-lang=tr] [data-l=tr],html[data-lang=de] [data-l=de]{display:revert}
+.pz-main{max-width:34rem}
+.pz-ok,html[data-state=ok] .pz-none{display:none}
+html[data-state=ok] .pz-ok{display:block}
+.pz-board{display:block;width:100%;max-width:30rem;height:auto;margin:0 0 1rem}
+.pz-bg{fill:#FFFDF7}
+.pz-thin{stroke:#D9D2C0;stroke-width:1}
+.pz-thick{stroke:#1D2B4F;stroke-width:3}
+.pz-frame{fill:none;stroke:#1D2B4F;stroke-width:3}
+.pz-digit{fill:#1D2B4F;font:700 30px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-anchor:middle;dominant-baseline:central}
+.pz-line{display:block;font:0.85rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;margin:0 0 1rem}
+.pz-empty{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.3rem .3rem;margin:0 0 1.4rem}
+.pz-lang a{cursor:pointer}
+.pz-lang [aria-current]{font-weight:700;color:var(--ink);text-decoration:none}
+.pz-alt{display:none}
+@media (prefers-color-scheme:dark){
+.pz-bg{fill:#1A2238}.pz-thin{stroke:#34405F}.pz-thick,.pz-frame{stroke:#8E9BBD}.pz-digit{fill:#F3F5FB}
+}
