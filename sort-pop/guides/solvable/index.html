@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is every ball sort level solvable? We tested 300</title>
+<meta name="description" content="All 300 Sort Pop levels can be solved, but in at least 203 of them one wrong move loses the board. How to spot a lost board and what to do next.">
+<meta name="theme-color" content="#1E1038">
+<link rel="canonical" href="https://cankocacik.github.io/mobile-apps/sort-pop/guides/solvable/">
+<meta property="og:title" content="Is every ball sort level solvable? We tested 300"><meta property="og:description" content="All 300 Sort Pop levels can be solved, but in at least 203 of them one wrong move loses the board. How to spot a lost board and what to do next."><meta property="og:image" content="https://cankocacik.github.io/mobile-apps/sort-pop/assets/og-en.jpg">
+<link rel="icon" href="../../assets/favicon-32.png">
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#1E1038;color:#F4ECFF;font:17px/1.6 ui-rounded,"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#FFD23F}main,header,footer{max-width:68rem;margin:0 auto;padding:0 1.25rem}header{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
+.b{display:flex;gap:.7rem;align-items:center;font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}.b img{border-radius:22%}
+.hero{padding:3rem 0 1.5rem;text-align:center}h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 1rem;text-wrap:balance}.hero p{max-width:34rem;margin:0 auto;color:#D6C8F2;font-size:1.15rem}
+.s{display:flex;gap:1rem;overflow-x:auto;padding:1.5rem 0 2rem;scroll-snap-type:x mandatory}.s img{height:auto;width:min(270px,70vw);aspect-ratio:9/16;border-radius:22px;scroll-snap-align:center;flex:none}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;padding:0;margin:0 0 2.5rem;list-style:none}.f li{background:rgba(255,255,255,.07);border-radius:18px;padding:1rem 1.15rem}.f b{display:block;color:#fff}
+h2{font-size:1.2rem;margin:1.6rem 0 .3rem}.q{max-width:42rem}footer{padding-top:2rem;padding-bottom:3rem;color:#B7A6DC;font-size:.95rem}.download{display:inline-block;background:#FFD23F;color:#1E1038;padding:.8rem 1.4rem;margin-top:1.35rem;border-radius:2rem;font-weight:800;text-decoration:none}.download:hover{background:#ffe68b}.download:focus-visible{outline:3px solid white;outline-offset:5px}
+
+.g{max-width:44rem}.g h1{font-size:clamp(2rem,6vw,3rem);margin-top:2rem}.g h2{font-size:1.45rem;margin:2.2rem 0 .5rem}.g .lead{font-size:1.15rem}.g li{margin:.5rem 0}
+.g table{border-collapse:collapse;width:100%;margin:1rem 0}.g th,.g td{padding:.5rem .55rem;text-align:left;border-bottom:1px solid rgba(255,255,255,.18);vertical-align:top}.g th+th,.g td+td{text-align:right}.g th{color:#D6C8F2;font-size:.92rem}
+.g figure{margin:1.2rem 0}.g figure svg{display:block;width:100%;height:auto;max-width:30rem}.g figcaption{color:#D6C8F2;font-size:.95rem;margin-top:.4rem}.g hr{border:0;border-top:1px solid rgba(255,255,255,.18);margin:2rem 0}
+.g td:first-child{white-space:nowrap}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is every ball sort level solvable? We tested 300", "description": "All 300 Sort Pop levels can be solved, but in at least 203 of them one wrong move loses the board. How to spot a lost board and what to do next.", "inLanguage": "en", "mainEntityOfPage": "https://cankocacik.github.io/mobile-apps/sort-pop/guides/solvable/", "dateModified": "2027-01-01", "author": {"@type": "Organization", "name": "Sort Pop", "url": "https://cankocacik.github.io/mobile-apps/sort-pop/"}}</script>
+</head>
+<body>
+<header><a class="b" href="../../"><img src="../../assets/icon-192.png" width="44" height="44" alt="">Sort Pop</a></header>
+<main class="g">
+<h1>Is every ball sort level solvable?</h1>
+<p class="lead">In Sort Pop, our own game, yes. All 300 journey levels can be solved without an extra tube. But you can still ruin one. In at least 203 of the 300, a single wrong move turns a board you can win into one you can't. Most of the time the game lets you keep moving, so it is easy to miss.</p>
+<p>We can't answer for other games. Check whether the store page says that every level can be solved without extra tubes. If it doesn't, you can't be sure that it is you and not the level.</p>
+<h2>How often one move loses the board</h2>
+<p>We took the shortest solution of each level and stopped before every move. At each stop we tried every legal move and let a computer search everything that could follow. If nothing led to a win, we counted the board as lost.</p>
+<table>
+<thead>
+<tr>
+<th>Levels</th>
+<th>Can be lost with one move</th>
+<th>Can be lost on the very first move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–50</td>
+<td>17 of 50</td>
+<td>0</td>
+</tr>
+<tr>
+<td>51–100</td>
+<td>19 of 50</td>
+<td>0</td>
+</tr>
+<tr>
+<td>101–150</td>
+<td>39 of 50</td>
+<td>16</td>
+</tr>
+<tr>
+<td>151–200</td>
+<td>40 of 50</td>
+<td>21</td>
+</tr>
+<tr>
+<td>201–250</td>
+<td>43 of 50</td>
+<td>5</td>
+</tr>
+<tr>
+<td>251–300</td>
+<td>45 of 50</td>
+<td>11</td>
+</tr>
+<tr>
+<td><strong>All</strong></td>
+<td><strong>203 of 300</strong></td>
+<td><strong>53</strong></td>
+</tr>
+</tbody>
+</table>
+<p>These are minimums. We only looked at boards along the shortest solution. If you take a longer way, you pass through other boards with traps of their own.</p>
+<h2>A losing move that looks right</h2>
+<p>This is level 10 of Sort Pop, four moves in. Eight moves are possible here, and seven of them are fine.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 262" role="img" aria-labelledby="sp-01-trap-t sp-01-trap-d" font-family="system-ui,-apple-system,sans-serif"><title id="sp-01-trap-t">Level 10 of Sort Pop: the losing move is tube 4 to tube 8</title><desc id="sp-01-trap-d">Tube 1, bottom to top: violet, violet, pink, orange. Tube 2, bottom to top: yellow, blue, blue, blue. Tube 3, bottom to top: yellow, violet, green, green. Tube 4, bottom to top: violet, blue, yellow, yellow. Tube 5, bottom to top: green. Tube 6, bottom to top: green, orange, orange, orange. Tube 7, bottom to top: pink, pink, pink. Tube 8, bottom to top: empty.</desc><rect width="428" height="262" rx="16" fill="#2A1A52"/><path d="M14 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="34" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">1</text><circle cx="34" cy="207" r="17" fill="#B58CFF"/><text x="34" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="34" cy="169" r="17" fill="#B58CFF"/><text x="34" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="34" cy="131" r="17" fill="#FF7EB6"/><text x="34" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="34" cy="93" r="17" fill="#FF9F43"/><text x="34" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><path d="M66 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="86" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">2</text><circle cx="86" cy="207" r="17" fill="#FFE066"/><text x="86" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="86" cy="169" r="17" fill="#5AB4FF"/><text x="86" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="86" cy="131" r="17" fill="#5AB4FF"/><text x="86" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="86" cy="93" r="17" fill="#5AB4FF"/><text x="86" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><path d="M118 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="138" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">3</text><circle cx="138" cy="207" r="17" fill="#FFE066"/><text x="138" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="138" cy="169" r="17" fill="#B58CFF"/><text x="138" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="138" cy="131" r="17" fill="#4CD787"/><text x="138" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><circle cx="138" cy="93" r="17" fill="#4CD787"/><text x="138" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><path d="M170 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="190" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">4</text><circle cx="190" cy="207" r="17" fill="#B58CFF"/><text x="190" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="190" cy="169" r="17" fill="#5AB4FF"/><text x="190" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="190" cy="131" r="17" fill="#FFE066"/><text x="190" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="190" cy="93" r="17" fill="#FFE066"/><text x="190" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><path d="M222 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="242" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">5</text><circle cx="242" cy="207" r="17" fill="#4CD787"/><text x="242" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><path d="M274 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="294" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">6</text><circle cx="294" cy="207" r="17" fill="#4CD787"/><text x="294" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><circle cx="294" cy="169" r="17" fill="#FF9F43"/><text x="294" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><circle cx="294" cy="131" r="17" fill="#FF9F43"/><text x="294" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><circle cx="294" cy="93" r="17" fill="#FF9F43"/><text x="294" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><path d="M326 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="346" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">7</text><circle cx="346" cy="207" r="17" fill="#FF7EB6"/><text x="346" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="346" cy="169" r="17" fill="#FF7EB6"/><text x="346" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="346" cy="131" r="17" fill="#FF7EB6"/><text x="346" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><path d="M378 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="398" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">8</text><path d="M190 52C190 14 398 14 398 44" fill="none" stroke="#FFD23F" stroke-width="3" stroke-dasharray="6 5"/><path d="M391 42L398 54L405 42z" fill="#FFD23F"/></svg><figcaption>Level 10 after four moves. The arrow shows the move that loses.</figcaption></figure>
+<p>The eighth is the one with the arrow: pour the two yellow balls from tube 4 into the empty tube. It looks tidy, because two balls of the same color end up together. But it uses up the last empty tube, and after it the board can't be won.</p>
+<p>Do this first instead:</p>
+<ol>
+<li>Pour the two green balls from tube 3 onto the green ball in tube 5.</li>
+<li>Pour the three orange balls from tube 6 into the empty tube 8.</li>
+<li>Pour the three green balls from tube 5 into tube 6. Green is finished, and tube 5 is empty.</li>
+</ol>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 262" role="img" aria-labelledby="sp-02-better-t sp-02-better-d" font-family="system-ui,-apple-system,sans-serif"><title id="sp-02-better-t">The same board three moves later: tube 5 is empty and takes the two yellow balls</title><desc id="sp-02-better-d">Tube 1, bottom to top: violet, violet, pink, orange. Tube 2, bottom to top: yellow, blue, blue, blue. Tube 3, bottom to top: yellow, violet. Tube 4, bottom to top: violet, blue, yellow, yellow. Tube 5, bottom to top: empty. Tube 6, bottom to top: green, green, green, green. Tube 7, bottom to top: pink, pink, pink. Tube 8, bottom to top: orange, orange, orange.</desc><rect width="428" height="262" rx="16" fill="#2A1A52"/><path d="M14 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="34" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">1</text><circle cx="34" cy="207" r="17" fill="#B58CFF"/><text x="34" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="34" cy="169" r="17" fill="#B58CFF"/><text x="34" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="34" cy="131" r="17" fill="#FF7EB6"/><text x="34" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="34" cy="93" r="17" fill="#FF9F43"/><text x="34" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><path d="M66 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="86" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">2</text><circle cx="86" cy="207" r="17" fill="#FFE066"/><text x="86" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="86" cy="169" r="17" fill="#5AB4FF"/><text x="86" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="86" cy="131" r="17" fill="#5AB4FF"/><text x="86" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="86" cy="93" r="17" fill="#5AB4FF"/><text x="86" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><path d="M118 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="138" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">3</text><circle cx="138" cy="207" r="17" fill="#FFE066"/><text x="138" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="138" cy="169" r="17" fill="#B58CFF"/><text x="138" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><path d="M170 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="190" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">4</text><circle cx="190" cy="207" r="17" fill="#B58CFF"/><text x="190" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">V</text><circle cx="190" cy="169" r="17" fill="#5AB4FF"/><text x="190" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">B</text><circle cx="190" cy="131" r="17" fill="#FFE066"/><text x="190" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><circle cx="190" cy="93" r="17" fill="#FFE066"/><text x="190" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">Y</text><path d="M222 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="242" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">5</text><path d="M274 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="294" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">6</text><circle cx="294" cy="207" r="17" fill="#4CD787"/><text x="294" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><circle cx="294" cy="169" r="17" fill="#4CD787"/><text x="294" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><circle cx="294" cy="131" r="17" fill="#4CD787"/><text x="294" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><circle cx="294" cy="93" r="17" fill="#4CD787"/><text x="294" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">G</text><path d="M326 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="346" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">7</text><circle cx="346" cy="207" r="17" fill="#FF7EB6"/><text x="346" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="346" cy="169" r="17" fill="#FF7EB6"/><text x="346" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><circle cx="346" cy="131" r="17" fill="#FF7EB6"/><text x="346" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">P</text><path d="M378 60v148a20 20 0 0 0 40 0V60" fill="rgba(255,255,255,.08)" stroke="#CDBBF5" stroke-width="2"/><text x="398" y="252" text-anchor="middle" font-size="15" fill="#D6C8F2">8</text><circle cx="398" cy="207" r="17" fill="#FF9F43"/><text x="398" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><circle cx="398" cy="169" r="17" fill="#FF9F43"/><text x="398" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><circle cx="398" cy="131" r="17" fill="#FF9F43"/><text x="398" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1E1038">O</text><path d="M190 52C190 14 242 14 242 44" fill="none" stroke="#FFD23F" stroke-width="3" stroke-dasharray="6 5"/><path d="M235 42L242 54L249 42z" fill="#FFD23F"/></svg><figcaption>Three moves later, tube 5 is empty and green is done.</figcaption></figure>
+<p>Now the two yellow balls can go into an empty tube, and the level can still be won. It was the same move, only three moves too early.</p>
+<h2>How to tell that a board is lost</h2>
+<p>Having moves left proves nothing. We found 915 losing moves, and after 802 of them there was still at least one legal move. So look for these signs:</p>
+<ul>
+<li>You have no empty tube, and no ball on top matches another ball on top that has room above it. Then nothing can move, and the board is lost for certain.</li>
+<li>The only moves left send the same balls back and forth. That board is probably lost.</li>
+<li>Every ball you need is under a color that has nowhere to go. Be suspicious, but try a few undos before you give up.</li>
+</ul>
+<p>Sort Pop checks this for you. When it has proved that the board can't be won, a line of text tells you so. It appears a few moves after the mistake, or right away if nothing can move. It is free and switched on from the start. No message is not a promise, though: the game stays silent when it isn't certain.</p>
+<h2>Moves to think about twice</h2>
+<p>Of the 915 losing moves:</p>
+<ul>
+<li><strong>544 went into an empty tube.</strong> Before you use one, know which ball comes next and how the tube will be finished or emptied again.</li>
+<li><strong>220 went onto the same color.</strong> A match is not always a good move. It can fill a tube you needed open.</li>
+<li><strong>151 went into a short tube.</strong> In Sort Pop a short tube holds three balls at most and has to be empty at the end, so it is only a place to park.</li>
+</ul>
+<h2>What to do when the board is lost</h2>
+<ol>
+<li><strong>Undo one move at a time.</strong> Stop when you have a real choice again, then pick a different move. In Sort Pop undo is free and has no limit.</li>
+<li><strong>Restart if the mistake was early.</strong> In levels 101 to 300 it can be the very first move.</li>
+<li><strong>Use an extra tube if you want to keep the board.</strong> We added one empty tube to all 915 lost boards, and every one of them could be won again. In Sort Pop one extra tube a day is free. For more, you can watch a video, buy a pack of ten or buy Plus. No level needs one.</li>
+</ol>
+<h2>What this test does not show</h2>
+<p>It covers the 300 journey levels of Sort Pop 1.0.0, not the daily puzzles, free play or any other game. It doesn't measure how hard a level feels. To check the result, we searched 102 of the lost boards a second time with a simpler program, and all 102 were lost.</p>
+<hr />
+<p>Sort Pop is a ball sort puzzle for Android. It is free to play and has no ads between levels. Videos play only if you ask for a hint or an extra tube, and the first hint in each attempt is free. Plus is an optional one-time purchase that removes the videos.</p>
+<p><a class="download" href="https://play.google.com/store/apps/details?id=com.sortpop.game&amp;referrer=utm_source%3Dweb_solvable%26utm_medium%3Dweb%26utm_campaign%3Den">Get Sort Pop on Google Play</a></p>
+</main>
+<footer><a href="../../../privacy/sort-pop/en/">Privacy</a> · <a href="../../../terms/sort-pop/en/">Terms</a></footer>
+</body>
+</html>

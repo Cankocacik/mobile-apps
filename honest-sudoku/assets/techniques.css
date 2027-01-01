@@ -53,6 +53,20 @@ ul.same{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;list-style:none;padding:0;m
 footer{margin-top:3.5rem;padding:1.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
 footer a{display:inline-block;margin:0 1rem .4rem 0}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+/* articles: a table, a numbered order, a solved example, a solution that opens */
+ol.sequence{max-width:46rem;margin:0 0 1rem;padding-left:1.5rem}
+ol.sequence li{margin:0 0 .7rem}
+.data{border-collapse:collapse;width:100%;max-width:34rem;margin:0 0 1.2rem;font-size:1rem}
+.data th,.data td{border-bottom:1px solid var(--line);padding:.55rem .6rem;text-align:left;vertical-align:top}
+.data th{font-size:.95rem;color:var(--muted)}
+.data th+th,.data td+td{text-align:right;font-variant-numeric:tabular-nums}
+.walk{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem 2rem;align-items:start;margin:0 0 1.6rem}
+@media (min-width:56rem){.walk{grid-template-columns:minmax(0,26rem) minmax(0,1fr)}}
+.walk ul{padding-left:1.2rem;margin:0 0 1rem}.walk h3{margin-top:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem 1.1rem;margin:0 0 1rem;max-width:30rem}
+summary{cursor:pointer;font-weight:700;padding:.35rem 0}
+.solution{margin:.6rem 0 .3rem;font:1.05rem/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto}
+.level{margin:1.8rem 0 .7rem}
 @media (prefers-color-scheme:dark){
 :root{--paper:#111729;--ink:#EEF1F8;--card:#1A2340;--line:#2E3A60;--muted:#B5BED6;--blue:#6CB9F0;--brick:#FF8552}
 .btn{border-color:var(--amber)}.btn.alt{border-color:var(--ink)}.tier,.plus{color:#111729}
